@@ -5,6 +5,10 @@ on:
   pull_request:
   workflow_dispatch:
     inputs:
+      test_runtime:
+        description: Verify Ollama ARM64 signatures and run local translation checks
+        type: boolean
+        default: false
       sign:
         description: Request manual SignPath approval for both builds
         type: boolean
@@ -71,6 +75,10 @@ jobs:
           name: unsigned-${{ matrix.arch }}
           path: KotoRelay.exe
           if-no-files-found: error
+      - name: Verify ARM64 runtime and translate synthetic messages
+        if: github.event_name == 'workflow_dispatch' && inputs.test_runtime && !inputs.sign && matrix.arch == 'arm64'
+        shell: pwsh
+        run: ./packaging/test-arm64.ps1
       - name: Request SignPath approval
         if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && github.repository == 'okamuru/KotoRelay' && inputs.sign
         uses: signpath/github-action-submit-signing-request@f6fab66967157cd0cb21458b70a4dcf0d0c273eb # v3
