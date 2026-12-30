@@ -1,0 +1,1065 @@
+part	Abs	絶対値
+part	Add	加算
+part	Air Filter	空気フィルター
+part	Air Ram	エアラム
+part	Air Scoop Intake 1x1	吸気スクープ1x1
+part	Air-Air Heat Exchanger 2x2	空気対空気熱交換器2x2
+part	Air-Air Heat Exchanger 2x5	空気対空気熱交換器2x5
+part	Air-Air Heat Exchanger 3x9	空気対空気熱交換器3x9
+part	Air-Liquid Heat Exchanger 1x2	空気対液体熱交換器1x2
+part	Air-Liquid Heat Exchanger 5x2	空気対液体熱交換器5x2
+part	Air-Liquid Heat Exchanger 5x3	空気対液体熱交換器5x3
+part	Air-Liquid Heat Exchanger 9x3	空気対液体熱交換器9x3
+part	Air-Liquid Heat Exchanger 9x5	空気対液体熱交換器9x5
+part	Aircraft Propeller	航空機用プロペラ
+part	Altimeter	高度計
+part	And	ANDゲート
+part	Angular Speed Sensor	角速度センサー|角速度センサ
+part	Artificial Horizon	人工水平儀
+part	Artillery Cannon	榴弾砲
+part	Artillery Cannon Barrel Extension	榴弾砲延長砲身
+part	Artillery Cannon Belt (Connector)	榴弾砲給弾ベルト（コネクター）
+part	Artillery Cannon Belt (Corner Inner)	榴弾砲給弾ベルト（コーナー内側）
+part	Artillery Cannon Belt (Corner Outer)	榴弾砲給弾ベルト（コーナー外側）
+part	Artillery Cannon Belt (Corner)	榴弾砲給弾ベルト（コーナー）
+part	Artillery Cannon Belt (Feeder)	榴弾砲給弾ベルト（給弾機）
+part	Artillery Cannon Belt (Flexible)	榴弾砲給弾ベルト（可動式）
+part	Artillery Cannon Belt (Junction)	榴弾砲給弾ベルト（分岐）
+part	Artillery Cannon Belt (Straight)	榴弾砲給弾ベルト（直線）
+part	Artillery Cannon Muzzle Brake	榴弾砲マズルブレーキ
+part	Astronomy Sensor	天体センサー
+part	Autocannon Ammo Drum (Large)	機関砲弾薬ドラム（大型）
+part	Autocannon Ammo Drum (Medium)	機関砲弾薬ドラム（中型）
+part	Autocannon Ammo Drum (Small)	機関砲弾薬ドラム（小型）
+part	Autocannon Belt (Connector)	機関砲給弾ベルト（コネクター）
+part	Autocannon Belt (Corner Flat)	機関砲給弾ベルト（コーナー平面）
+part	Autocannon Belt (Corner)	機関砲給弾ベルト（コーナー）
+part	Autocannon Belt (Feeder)	機関砲給弾ベルト（給弾機）
+part	Autocannon Belt (Flexible)	機関砲給弾ベルト（可動式）
+part	Autocannon Belt (Junction)	機関砲給弾ベルト（分岐）
+part	Autocannon Belt (Straight)	機関砲給弾ベルト（直線）
+part	Azimuth Thruster	アジマススラスター
+part	Barometer	気圧計
+part	Battle Cannon	戦車砲
+part	Battle Cannon Barrel Extension	戦車砲延長砲身
+part	Battle Cannon Belt (Connector)	戦車砲給弾ベルト（コネクター）
+part	Battle Cannon Belt (Corner Inner)	戦車砲給弾ベルト（コーナー内側）
+part	Battle Cannon Belt (Corner Outer)	戦車砲給弾ベルト（コーナー外側）
+part	Battle Cannon Belt (Corner)	戦車砲給弾ベルト（コーナー）
+part	Battle Cannon Belt (Feeder)	戦車砲給弾ベルト（給弾機）
+part	Battle Cannon Belt (Flexible)	戦車砲給弾ベルト（可動式）
+part	Battle Cannon Belt (Junction)	戦車砲給弾ベルト（分岐）
+part	Battle Cannon Belt (Straight)	戦車砲給弾ベルト（直線）
+part	Battle Cannon Muzzle Brake	戦車砲マズルブレーキ
+part	Bed	ベッド
+part	Bertha Cannon	ベルタ砲
+part	Bertha Cannon Barrel Extension	ベルタ砲延長砲身
+part	Bertha Cannon Belt (Connector)	ベルタ砲給弾ベルト（コネクター）
+part	Bertha Cannon Belt (Corner Inner)	ベルタ砲給弾ベルト（コーナー内側）
+part	Bertha Cannon Belt (Corner Outer)	ベルタ砲給弾ベルト（コーナー外側）
+part	Bertha Cannon Belt (Corner)	ベルタ砲給弾ベルト（コーナー）
+part	Bertha Cannon Belt (Feeder)	ベルタ砲給弾ベルト（給弾機）
+part	Bertha Cannon Belt (Flexible)	ベルタ砲給弾ベルト（可動式）
+part	Bertha Cannon Belt (Junction)	ベルタ砲給弾ベルト（分岐）
+part	Bertha Cannon Belt (Straight)	ベルタ砲給弾ベルト（直線）
+part	Blinker	点滅回路
+part	Block	ブロック
+part	Buoyancy Float Block	浮力ブロック
+part	Buoyancy Float Pyramid	浮力ピラミッド
+part	Buoyancy Float Wedge	浮力ウェッジ
+part	Buzzer	ブザー
+part	Camera Gimbal	カメラジンバル
+part	Camera Medium	中型カメラ
+part	Camera Small	小型カメラ
+part	Camera Stabilized	カメラ安定化
+part	Capacitor	コンデンサ
+part	Catalytic Converter	触媒コンバーター
+part	Centrifugal Separator	遠心分離機
+part	Clamp	クランプ
+part	Clock	時計
+part	Clutch	クラッチ
+part	Compact Linear Track Base	小型リニアトラック基部
+part	Compact Linear Track Extension	小型リニアトラック延長部
+part	Compact Linear Track Head	小型リニアトラックヘッド
+part	Compact Pilot Seat	小型操縦席
+part	Compact Pivot	小型ピボット
+part	Compact Pivot (Power)	小型ピボット（動力）
+part	Compact Robotic Pivot	小型ロボティックピボット
+part	Compact Velocity Pivot	小型速度ピボット
+part	Compass Ball	コンパスボール
+part	Compass Sensor	コンパスセンサー|コンパスセンサ
+part	Constant Number	定数数値
+part	Constant On Signal	常時オン信号
+part	Contact Sensor	接触センサー
+part	Control Fin Large	大型制御フィン
+part	Control Fin Medium	中型制御フィン
+part	Control Fin Small	小型制御フィン
+part	Control Handle	制御ハンドル
+part	Control Surface (Large)	動翼（大型）
+part	Control Surface (Medium)	動翼（中型）
+part	Control Surface (Small)	動翼（小型）
+part	Counter	カウンター
+part	Counter (Ping Pong)	カウンター（往復）
+part	Cryo Cooler	極低温冷却器
+part	Data Logger (Bool)	データロガー（ブール値）
+part	Data Logger (Number)	データロガー（数値）
+part	Delay	遅延
+part	Desalinator	海水淡水化装置
+part	Dial	ダイヤル
+part	Digital Display	デジタルディスプレイ
+part	Distance Sensor	距離センサー
+part	Divide	除算
+part	Door Frame Controller	ドアフレームコントローラー
+part	Door Frame Corner	ドアフレームコーナー
+part	Door Frame Edge	ドアフレーム縁
+part	Door Panel Corner	ドアパネルコーナー
+part	Door Panel Edge	ドアパネル縁
+part	Driver seat	運転席
+part	Duct	ダクト
+part	Duct Large	大型ダクト
+part	Duct Medium	中型ダクト
+part	Electric Battery Large	大型バッテリー
+part	Electric Battery Medium	中型バッテリー
+part	Electric Battery Small	小型バッテリー
+part	Electric Cable Pulley	電力ケーブル滑車
+part	Electric Cable Pulley (Corner)	電力ケーブル滑車（コーナー）
+part	Electric Charger	電動充電器
+part	Electric Circuit Breaker	ブレーカー
+part	Electric Connector	電気コネクター
+part	Electric Furnace	電気炉
+part	Electric Relay	電気リレー
+part	Electrical Cable Anchor	電気ケーブルアンカー
+part	Equipment Inventory (Hand Grenade)	装備ラック（手榴弾）
+part	Equipment Inventory (Pistol Ammo)	装備ラック（拳銃弾薬）
+part	Equipment inventory (Binoculars)	装備ラック（双眼鏡）
+part	Equipment inventory (C4 Detonator)	装備ラック（C4起爆装置）
+part	Equipment inventory (C4 Explosive)	装備ラック（C4爆薬）
+part	Equipment inventory (Cable)	装備ラック（ケーブル）
+part	Equipment inventory (Compass)	装備ラック（コンパス）
+part	Equipment inventory (Defibrillator)	装備ラック（除細動器）
+part	Equipment inventory (Dog Whistle)	装備ラック（犬笛）
+part	Equipment inventory (Fire Extinguisher)	装備ラック（消火器）
+part	Equipment inventory (First Aid Kit)	装備ラック（救急キット）
+part	Equipment inventory (Fishing Rod)	装備ラック（釣り竿）
+part	Equipment inventory (Flare)	装備ラック（フレア）
+part	Equipment inventory (Flaregun Ammo)	装備ラック（信号拳銃弾薬）
+part	Equipment inventory (Flaregun)	装備ラック（信号拳銃）
+part	Equipment inventory (Flashlight)	装備ラック（懐中電灯）
+part	Equipment inventory (Glowstick)	装備ラック（ケミカルライト）
+part	Equipment inventory (Hose)	装備ラック（ホース）
+part	Equipment inventory (Night Vision Binoculars)	装備ラック（暗視双眼鏡）
+part	Equipment inventory (Oxygen Mask)	装備ラック（酸素マスク）
+part	Equipment inventory (Pistol)	装備ラック（拳銃）
+part	Equipment inventory (Radiation Detector)	装備ラック（放射線探知機）
+part	Equipment inventory (Radio Signal Locator)	装備ラック（無線信号位置探知機）
+part	Equipment inventory (Radio)	装備ラック（無線）
+part	Equipment inventory (Remote Control Unit)	装備ラック（リモコン）
+part	Equipment inventory (Rifle Ammo)	装備ラック（ライフル弾薬）
+part	Equipment inventory (Rifle)	装備ラック（ライフル）
+part	Equipment inventory (Rope)	装備ラック（ロープ）
+part	Equipment inventory (SMG Ammo)	装備ラック（SMG弾薬）
+part	Equipment inventory (SMG)	装備ラック（SMG）
+part	Equipment inventory (Speargun Ammo)	装備ラック（水中銃弾薬）
+part	Equipment inventory (Speargun)	装備ラック（水中銃）
+part	Equipment inventory (Strobe Light)	装備ラック（ストロボライト）
+part	Equipment inventory (Strobe Light, Infrared)	装備ラック（赤外線ストロボライト）
+part	Equipment inventory (Transponder)	装備ラック（トランスポンダー）
+part	Equipment inventory (Underwater Welding Torch)	装備ラック（水中溶接トーチ）
+part	Equipment inventory (Welding Torch)	装備ラック（溶接トーチ）
+part	Exponent	べき乗
+part	Fin Rudder	フィン舵
+part	Firebox	火室
+part	Firebox Large	大型火室
+part	Fishfinder	魚群探知機
+part	Flag (Large)	旗（大型）
+part	Flag (Medium)	旗（中型）
+part	Flag (Small)	旗（小型）
+part	Flare Launcher	フレア発射機
+part	Flexible Duct	可動式ダクト
+part	Fluid Cannon	放水砲
+part	Fluid Connector	流体コネクター
+part	Fluid Exhaust	流体排気口
+part	Fluid Filter	流体フィルター
+part	Fluid Flow Valve	流体流量バルブ
+part	Fluid Heat Radiator	流体放熱器
+part	Fluid Heat Radiator 3x3 (Electric)	流体放熱器3x3（電動）
+part	Fluid Heat Radiator 5x5 (Electric)	流体放熱器5x5（電動）
+part	Fluid Heat Sink	流体ヒートシンク
+part	Fluid Hose Anchor	流体ホースアンカー
+part	Fluid Hose Pulley	流体ホース滑車
+part	Fluid Hose Pulley (Corner)	流体ホース滑車（コーナー）
+part	Fluid Intake	流体吸入口
+part	Fluid Jet	流体ジェット
+part	Fluid Nozzle	流体ノズル
+part	Fluid On/Off Valve	流体開閉バルブ
+part	Fluid On/Off Valve (Manual)	流体開閉バルブ（手動）
+part	Fluid Port	流体ポート
+part	Fluid Port End	流体ポート端部
+part	Fluid Pressure Sensor	流体圧力センサー
+part	Fluid Pump	流体ポンプ
+part	Fluid Pump (Manual)	流体ポンプ（手動）
+part	Fluid Slot Port	流体スロットポート
+part	Fluid Spawner	流体スポナー
+part	Fluid Tank Large	大型流体タンク
+part	Fluid Tank Medium	中型流体タンク
+part	Fluid Tank Small	小型流体タンク
+part	Fluid Variable Valve	流体可変バルブ
+part	Foghorn	霧笛
+part	Fractional Distillation Port	分留ポート
+part	Friction Pad	摩擦パッド
+part	Function (1 input)	関数（1入力）
+part	Function (3 inputs)	関数（3入力）
+part	Funnel Duct	煙突ダクト
+part	GPS Sensor	GPSセンサー
+part	Gas Meter	気体計器
+part	Gas Relief Valve	気体逃し弁
+part	Gas Tank (Huge)	気体タンク（超大型）
+part	Gas Tank (Large)	気体タンク（大型）
+part	Gas Tank (Medium)	気体タンク（中型）
+part	Gas Tank (Small)	気体タンク（小型）
+part	Gauge Display	ゲージディスプレイ
+part	Gearbox	ギアボックス
+part	Gearbox 1x1	ギアボックス1x1
+part	Gearbox 3x3	ギアボックス3x3
+part	Gearbox 5x5	ギアボックス5x5
+part	Giant Propeller	巨大プロペラ
+part	Greater-than	大なり比較器
+part	Gyro	ジャイロ
+part	HUD Large	大型HUD
+part	HUD Small	小型HUD
+part	Handle	ハンドル
+part	Hardpoint Connector Attachment	ハードポイントコネクター取付部
+part	Hardpoint Connector Attachment (Round)	ハードポイントコネクター取付部（丸型）
+part	Hardpoint Connector Body	ハードポイントコネクター本体
+part	Harness	ハーネス
+part	Heater	ヒーター
+part	Heavy Autocannon	重機関砲
+part	Heavy Autocannon Barrel Extension	重機関砲延長砲身
+part	Heavy Autocannon Muzzle Brake	重機関砲マズルブレーキ
+part	Heavy Large Rotor	重大型ローター
+part	Heavy Rotor	重ローター
+part	Helm	操舵輪
+part	Hinge Connector	ヒンジコネクター
+part	Hinged Dock Door	開き式ドックドア
+part	Hinged Dock Hatch	開き式ドックハッチ
+part	Hinged Door	開き式ドア
+part	Hinged Hatch	開き式ハッチ
+part	Hopper	ホッパー
+part	Hopper Large	大型ホッパー
+part	Hopper Medium	中型ホッパー
+part	Hose	ホース
+part	Huge Rotor	超大型ローター
+part	Huge Winch	超大型ウインチ
+part	Humidity Sensor	湿度センサー
+part	Hydrogen Electrolyser	水素電解装置
+part	Hydrogen Fuel Cell	水素燃料電池
+part	Impact Sensor	衝撃センサー
+part	Impeller Pump	インペラポンプ
+part	Impeller Pump (Small)	インペラポンプ（小型）
+part	Indicator Light	インジケーターライト
+part	Indicator Light (RGB)	インジケーターライト（RGB）
+part	Industrial Diesel Furnace	産業用ディーゼル炉
+part	Instrument Panel	計器パネル
+part	Inverse Pyramid	逆ピラミッド
+part	Inverse Pyramid 1x2	逆ピラミッド1x2
+part	Inverse Pyramid 1x4	逆ピラミッド1x4
+part	Inverse Pyramid 2x2	逆ピラミッド2x2
+part	Inverse Pyramid 2x4	逆ピラミッド2x4
+part	Inverse Pyramid 4x4	逆ピラミッド4x4
+part	JK Flip-Flop	JKフリップフロップ
+part	Jet Combustion Chamber	ジェット燃焼室
+part	Jet Compressor	ジェットコンプレッサー
+part	Jet Duct Angle	ジェットダクト曲がり
+part	Jet Duct Cross	ジェットダクト十字
+part	Jet Duct Diagonal	ジェットダクト斜め
+part	Jet Duct Straight	ジェットダクト直線
+part	Jet Duct T	ジェットダクトT
+part	Jet Exhaust	ジェット排気口
+part	Jet Exhaust Afterburner	ジェット排気口アフターバーナー
+part	Jet Exhaust Rotating	ジェット排気口回転式
+part	Jet Turbine Medium	中型ジェットタービン
+part	Jet Turbine Small	小型ジェットタービン
+part	Keel (Large)	キール（大型）
+part	Keel (Medium)	キール（中型）
+part	Keel (Small)	キール（小型）
+part	Keep Active Block	常時アクティブブロック|キープアクティブブロック
+part	Key Button	キーボタン
+part	Ladder	はしご
+part	Landing Float	着陸用フロート
+part	Large Connector	大型コネクター
+part	Large Ducted Fan	大型ダクテッドファン
+part	Large Electric Motor	大型電動モーター
+part	Large Engine	大型エンジン
+part	Large Fluid Pump	大型流体ポンプ
+part	Large Generator	大型発電機
+part	Large Jet Intake	大型ジェット吸入口
+part	Large Keypad	大型キーパッド
+part	Large Landing Wheel	大型着陸用車輪
+part	Large Pitchable Propeller	大型可変ピッチプロペラ
+part	Large Propeller	大型プロペラ
+part	Large Rotor	大型ローター
+part	Large Solar Cell	大型太陽電池
+part	Large Tyre	大型タイヤ
+part	Large Winch	大型ウインチ
+part	Large equipment inventory (Empty)	大型装備ラック（空）
+part	Laser Beacon	レーザービーコン
+part	Laser Distance Sensor	レーザー距離センサー
+part	Laser Point Sensor	レーザーポイントセンサー
+part	Laser Sensor (Missile)	レーザーセンサー（ミサイル）
+part	Less-Than	小なり比較器
+part	Light	ライト
+part	Light (RGB)	ライト（RGB）
+part	Light Autocannon	軽機関砲
+part	Light Autocannon Barrel Extension	軽機関砲延長砲身
+part	Light Autocannon Muzzle Brake	軽機関砲マズルブレーキ
+part	Linear Speed Sensor	線速度センサー|速度センサー|直線速度センサー
+part	Linear Track Base	リニアトラック基部
+part	Linear Track Extension	リニアトラック延長部
+part	Linear Track Head	リニアトラックヘッド
+part	Liquid Fuel Rocket	液体燃料ロケット
+part	Liquid Fuel Rocket (Large)	液体燃料ロケット（大型）
+part	Liquid Fuel Rocket (Small)	液体燃料ロケット（小型）
+part	Liquid Meter	液量計
+part	Liquid Relief Valve	液体逃し弁
+part	Liquid-Liquid Heat Exchanger 2x2	液体対液体熱交換器2x2
+part	Liquid-Liquid Heat Exchanger 5x5	液体対液体熱交換器5x5
+part	Lobster Pot	ロブスターかご
+part	Lockable Button	ロック式ボタン
+part	Machine Gun	機関銃
+part	Machine Gun Ammo Box	機関銃弾薬箱
+part	Machine Gun Ammo Box (Large)	機関銃弾薬箱（大型）
+part	Mag All	マグオール|マグネット
+part	Map Icon Block	マップアイコンブロック
+part	Medical Bed	医療用ベッド
+part	Medium Electric Motor	中型電動モーター
+part	Medium Engine	中型エンジン
+part	Medium Generator	中型発電機
+part	Medium Wheel	中型車輪
+part	Medium Winch	中型ウインチ
+part	Megaphone Speaker (Large)	拡声器スピーカー（大型）
+part	Megaphone Speaker (Small)	拡声器スピーカー（小型）
+part	Memory Register	メモリレジスタ
+part	Microphone	マイク
+part	Microprocessor	マイクロプロセッサ
+part	Mineral Converter	鉱物変換器
+part	Mineral Drill	鉱物ドリル
+part	Modular Engine Air Manifold	モジュラーエンジン空気マニホールド|吸気マニホールド
+part	Modular Engine Alternator	モジュラーエンジンオルタネーター
+part	Modular Engine Clutch 1x1	モジュラーエンジンクラッチ1x1
+part	Modular Engine Clutch 3x3	モジュラーエンジンクラッチ3x3
+part	Modular Engine Clutch 5x5	モジュラーエンジンクラッチ5x5
+part	Modular Engine Coolant Manifold	モジュラーエンジン冷却水マニホールド
+part	Modular Engine Crankshaft 1x1	モジュラーエンジンクランクシャフト1x1
+part	Modular Engine Crankshaft 3x1	モジュラーエンジンクランクシャフト3x1
+part	Modular Engine Crankshaft 3x3	モジュラーエンジンクランクシャフト3x3
+part	Modular Engine Crankshaft 5x5	モジュラーエンジンクランクシャフト5x5
+part	Modular Engine Crankshaft Converter 3 to 1	モジュラーエンジンクランクシャフト変換器3to1
+part	Modular Engine Crankshaft Converter 5 to 3	モジュラーエンジンクランクシャフト変換器5to3
+part	Modular Engine Cylinder 1x1	モジュラーエンジンシリンダー1x1
+part	Modular Engine Cylinder 3x3	モジュラーエンジンシリンダー3x3
+part	Modular Engine Cylinder 5x5	モジュラーエンジンシリンダー5x5
+part	Modular Engine Drive Belt 1x1	モジュラーエンジン駆動ベルト1x1
+part	Modular Engine Drive Belt 3x3	モジュラーエンジン駆動ベルト3x3
+part	Modular Engine Drive Belt 5x5	モジュラーエンジン駆動ベルト5x5
+part	Modular Engine Exhaust Manifold (Corner)	モジュラーエンジン排気マニホールド（コーナー）
+part	Modular Engine Exhaust Manifold (Straight)	モジュラーエンジン排気マニホールド（直線）
+part	Modular Engine Fluid Pump	モジュラーエンジン流体ポンプ
+part	Modular Engine Flywheel 1x1	モジュラーエンジンフライホイール1x1
+part	Modular Engine Flywheel 3x3	モジュラーエンジンフライホイール3x3
+part	Modular Engine Flywheel 5x5	モジュラーエンジンフライホイール5x5
+part	Modular Engine Fuel Manifold	モジュラーエンジン燃料マニホールド
+part	Modular Engine Manifold (Corner)	モジュラーエンジンマニホールド（コーナー）
+part	Modular Engine Manifold (Straight)	モジュラーエンジンマニホールド（直線）
+part	Modular Engine Manifold (T)	モジュラーエンジンマニホールド（T）
+part	Modular Engine Starter	モジュラーエンジンスターター
+part	Modular Engine Temperature Sensor	モジュラーエンジン温度センサー
+part	Modulo	剰余
+part	Monitor 1x1	モニター1x1
+part	Monitor 1x2	モニター1x2
+part	Monitor 1x3	モニター1x3
+part	Monitor 2x2	モニター2x2
+part	Monitor 2x3	モニター2x3
+part	Monitor 3x3	モニター3x3
+part	Monitor 5x3	モニター5x3
+part	Monitor 9x5	モニター9x5
+part	Mounted End-Effector	固定式エンドエフェクター
+part	Mounted Welder	固定溶接機
+part	Multiply	乗算
+part	Net Anchor	網アンカー
+part	Not	NOTゲート
+part	Nuclear Control Rod	原子炉制御棒
+part	Nuclear Fuel Assembly	原子炉燃料集合体
+part	Nuclear Fuel Rod	原子炉燃料棒
+part	Numerical Inverter	数値反転器
+part	Numerical Junction	数値分岐
+part	Numerical Switchbox	数値スイッチボックス
+part	Oil Rig Drill Clamp	油井ドリルクランプ
+part	Oil Rig Drill Clamp (End)	油井ドリルクランプ（端部）
+part	Oil Rig Drill Connector	油井ドリルコネクター
+part	Oil Rig Drill Swivel	油井ドリルスイベル
+part	Oil Rig Pumpjack	油井ポンプジャック
+part	Oil Rig Pumpjack B	油井ポンプジャックB
+part	Oil Rig Rod Storage	油井棒保管庫
+part	Oil Rig Rotary Table	油井回転台
+part	Oil Rig Well Head	油井坑口
+part	Or	ORゲート
+part	Outfit Inventory (Arctic)	スーツラック（防寒）
+part	Outfit Inventory (Armor Vest)	スーツラック（装甲ベスト）
+part	Outfit Inventory (Black Hawk Vest)	スーツラック（ブラックホークベスト）
+part	Outfit Inventory (Bomb Disposal)	スーツラック（爆弾処理）
+part	Outfit Inventory (Chest Rig)	スーツラック（チェストリグ）
+part	Outfit Inventory (Diving)	スーツラック（潜水）
+part	Outfit Inventory (Empty)	スーツラック（空）
+part	Outfit Inventory (Firefighter SCBA)	スーツラック（消防SCBA）
+part	Outfit Inventory (Firefighter)	スーツラック（消防）
+part	Outfit Inventory (Hazmat)	スーツラック（防護服）
+part	Outfit Inventory (Parachute)	スーツラック（パラシュート）
+part	Outfit Inventory (Plate Vest)	スーツラック（プレートベスト）
+part	Outfit Inventory (Scuba)	スーツラック（スキューバ）
+part	Outfit Inventory (Space Exploration)	スーツラック（宇宙探査）
+part	Outfit Inventory (Space)	スーツラック（宇宙）
+part	PID Controller	PIDコントローラー|PID制御器|PIDコントローラ
+part	Padded Seat	クッション付き座席
+part	Paintable Indicator	塗装可能インジケーター
+part	Paintable Sign	塗装可能看板
+part	Passenger Seat	助手席
+part	Physics Flooder	物理フラッダー
+part	Physics Sensor	物理センサー|物理センサ
+part	Pilot Seat	操縦席
+part	Pilot Seat (HOTAS)	操縦席（HOTAS）
+part	Pipe Angle	パイプ曲がり
+part	Pipe Angle (Enclosed)	パイプ曲がり（密閉型）
+part	Pipe Angle Corner	パイプ曲がりコーナー
+part	Pipe Angle Corner (Enclosed)	パイプ曲がりコーナー（密閉型）
+part	Pipe Cross	パイプ十字
+part	Pipe Cross (Enclosed)	パイプ十字（密閉型）
+part	Pipe Cross Corner	パイプ十字コーナー
+part	Pipe Cross Corner (Enclosed)	パイプ十字コーナー（密閉型）
+part	Pipe Omni	パイプ全方向
+part	Pipe Omni (Enclosed)	パイプ全方向（密閉型）
+part	Pipe Straight	パイプ直線
+part	Pipe Straight (Enclosed)	パイプ直線（密閉型）
+part	Pipe T-Piece	パイプT字
+part	Pipe T-Piece (Enclosed)	パイプT字（密閉型）
+part	Pipe T-Piece Corner	パイプT字コーナー
+part	Pipe T-Piece Corner (Enclosed)	パイプT字コーナー（密閉型）
+part	Piston Suspension	ピストンサスペンション
+part	Pitchable Propeller	可変ピッチプロペラ
+part	Pivot	ピボット
+part	Pivot (Power)	ピボット（動力）
+part	Player Sensor	プレイヤーセンサー
+part	Pneumatic Piston	空圧ピストン
+part	Porthole	丸窓
+part	Porthole Small	小型丸窓
+part	Power Add	動力加算
+part	Power Meter	動力計器
+part	Push Button	押しボタン
+part	Push Button (2 Sided)	押しボタン（両面）
+part	Push to Toggle	押下トグル変換
+part	Pyramid	ピラミッド
+part	Pyramid 1x2	ピラミッド1x2
+part	Pyramid 1x4	ピラミッド1x4
+part	Pyramid 2x2	ピラミッド2x2
+part	Pyramid 2x4	ピラミッド2x4
+part	Pyramid 4x4	ピラミッド4x4
+part	RCS Thruster	RCSスラスター
+part	RX Directional	RX指向性
+part	RX Directional (Large)	RX指向性（大型）
+part	Radar	レーダー
+part	Radar (AWACS)	レーダー（AWACS）|AWACSレーダー
+part	Radar (Basic)	レーダー（基本型）|基本レーダー
+part	Radar (Dish)	レーダー（パラボラ）|皿レーダー
+part	Radar (Huge)	レーダー（超大型）|超大型レーダー
+part	Radar (Large)	レーダー（大型）|大型レーダー
+part	Radar (Missile)	レーダー（ミサイル）|ミサイルレーダー
+part	Radar (Phalanx)	レーダー（ファランクス）|ファランクスレーダー
+part	Radar Detector	レーダー探知機
+part	Radiation Detector	放射線探知機
+part	Radio RX Huge	無線RX超大型
+part	Radio RX Large	大型無線RX
+part	Radio RX Medium	中型無線RX
+part	Radio RX Small	小型無線RX
+part	Radio Video Recv	無線映像受信機
+part	Radio Video Xmit	無線映像送信機
+part	Railing Segment Corner	手すりコーナー
+part	Railing Segment Corner Diagonal	手すりコーナー斜め
+part	Railing Segment Curve	手すりカーブ
+part	Railing Segment End	手すり端部
+part	Railing Segment End Diagonal	手すり端部斜め
+part	Railing Segment End Incline	手すり端部傾斜
+part	Railing Segment Extension	手すり延長部
+part	Railing Segment Extension Diagonal	手すり延長部斜め
+part	Railing Segment Extension Incline	手すり延長部傾斜
+part	Railing Segment Incline	手すり傾斜
+part	Railing Segment Middle	手すり中間
+part	Railing Segment Middle Diagonal	手すり中間斜め
+part	Rain Sensor	雨量センサー
+part	Reaction Wheel	リアクションホイール
+part	Reaction Wheel (Large)	リアクションホイール（大型）
+part	Reaction Wheel (Small)	リアクションホイール（小型）
+part	Robotic Door Hinge	ロボティックドアヒンジ
+part	Robotic Hinge	ロボティックヒンジ
+part	Robotic Pivot	ロボティックピボット|ロボピボ|ロボピボット
+part	Robotic Pivot (Fluid)	ロボティックピボット（流体）
+part	Robotic Pivot (Power)	ロボティックピボット（動力）
+part	Rocket Launcher	ロケット発射機
+part	Rope Anchor	ロープアンカー
+part	Rope Pulley	ロープ滑車
+part	Rope Pulley (Corner)	ロープ滑車（コーナー）
+part	Rotary Autocannon|RAC	回転式機関砲|ガトリング砲
+part	Rotary Autocannon Barrel Extension	回転式機関砲延長砲身
+part	Rotating Light	回転式ライト
+part	Rotor (Large)	ローター（大型）
+part	Rotor (Light)	ローター（ライト）
+part	Rotor (Small)	ローター（小型）
+part	Rotor (Tail)	ローター（尾部）
+part	Rotor End (Light)	ローター端部（ライト）
+part	Rotor Propeller (Large)	ロータープロペラ（大型）
+part	Rotor Propeller (Small)	ロータープロペラ（小型）
+part	Rotor Propeller End (Large)	ロータープロペラ端部（大型）
+part	Rotor Propeller End (Small)	ロータープロペラ端部（小型）
+part	Rudder	舵
+part	SR Latch	SRラッチ
+part	Saddle Passenger Seat	サドル助手席
+part	Saddle Seat	サドル座席
+part	Sail Anchor	帆アンカー
+part	Search Light	サーチライト
+part	Siren	サイレン
+part	Ski	スキー
+part	Ski (Small)	スキー（小型）
+part	Sliding Connector Gripper	スライド式コネクターグリッパー
+part	Sliding Connector Track	スライド式コネクターレール
+part	Sliding Door	スライド式ドア
+part	Sliding Door (Electric)	スライド式ドア（電動）
+part	Sliding Hatch	スライド式ハッチ
+part	Sliding Hatch (Electric)	スライド式ハッチ（電動）
+part	Slurry Filter	スラリーフィルター
+part	Small Connector	小型コネクター
+part	Small Ducted Fan	小型ダクテッドファン
+part	Small Electric Motor	小型電動モーター
+part	Small Engine	小型エンジン
+part	Small Generator	小型発電機
+part	Small Jet Intake	小型ジェット吸入口
+part	Small Keypad	小型キーパッド
+part	Small Pitchable Propeller	小型可変ピッチプロペラ
+part	Small Propeller	小型プロペラ
+part	Small Spotlight (Block)	小型スポットライト（ブロック）
+part	Small Spotlight (Mounted)	小型スポットライト（固定式）
+part	Small Tyre	小型タイヤ
+part	Small Wheel	小型車輪
+part	Small Winch	小型ウインチ
+part	Small equipment inventory (Empty)	小型装備ラック（空）
+part	Solar Cell	太陽電池
+part	Solid Rocket Booster (Huge)	固体ロケットブースター（超大型）
+part	Solid Rocket Booster (Large)	固体ロケットブースター（大型）
+part	Solid Rocket Booster (Medium)	固体ロケットブースター（中型）
+part	Solid Rocket Booster (Small)	固体ロケットブースター（小型）
+part	Solid Rocket Fuel (Huge)	固体ロケット燃料（超大型）
+part	Solid Rocket Fuel (Huge) (Fins)	固体ロケット燃料（超大型）（足ひれ）
+part	Solid Rocket Fuel (Large)	固体ロケット燃料（大型）
+part	Solid Rocket Fuel (Large) (Fins)	固体ロケット燃料（大型）（足ひれ）
+part	Solid Rocket Fuel (Medium)	固体ロケット燃料（中型）
+part	Solid Rocket Fuel (Medium) (Fins)	固体ロケット燃料（中型）（足ひれ）
+part	Solid Rocket Fuel (Small)	固体ロケット燃料（小型）
+part	Solid Rocket Fuel (Small) (Fins)	固体ロケット燃料（小型）（足ひれ）
+part	Sonar (Large)	ソナー（大型）
+part	Sonar (Medium)	ソナー（中型）
+part	Sonar (Small)	ソナー（小型）
+part	Sonar Noisemaker	ソナーノイズメーカー
+part	Space Seat	宇宙座席
+part	Speaker (Small)	スピーカー（小型）
+part	Stair Step	階段ステップ
+part	Stair Top	階段上部
+part	Static Block	固定ブロック
+part	Steam Boiler	蒸気ボイラー
+part	Steam Condenser	蒸気復水器
+part	Steam Piston (Large)	蒸気ピストン（大型）
+part	Steam Piston (Medium)	蒸気ピストン（中型）
+part	Steam Piston (Small)	蒸気ピストン（小型）
+part	Steam Turbine	蒸気タービン
+part	Steam Whistle	蒸気汽笛
+part	Stretcher	担架
+part	Subtract	減算
+part	Suspension	サスペンション
+part	Tank Drive Wheel (Huge)	履帯用起動輪（超大型）
+part	Tank Drive Wheel (Large)	履帯用起動輪（大型）
+part	Tank Drive Wheel (Medium)	履帯用起動輪（中型）
+part	Tank Drive Wheel (Small)	履帯用起動輪（小型）
+part	Tank Drive Wheel (Small/Wide)	履帯用起動輪（小型幅広）
+part	Tank Wheel (Huge)	履帯用転輪（超大型）
+part	Tank Wheel (Large)	履帯用転輪（大型）
+part	Tank Wheel (Medium)	履帯用転輪（中型）
+part	Tank Wheel (Small)	履帯用転輪（小型）
+part	Tank Wheel (Small/Wide)	履帯用転輪（小型幅広）
+part	Temperature Probe	温度プローブ
+part	Threshold Gate	しきい値ゲート
+part	Throttle Lever	スロットルレバー
+part	Tilt Sensor	傾斜センサー
+part	Toggle Button	トグルボタン
+part	Toggle Button (2 Sided)	トグルボタン（両面）
+part	Torque Connector	トルクコネクター
+part	Torque Crank	トルククランク
+part	Torque Meter	トルク計
+part	Train Junction Controller	鉄道分岐コントローラー
+part	Train Wheel Assembly Classic	鉄道車輪ユニット旧型
+part	Train Wheel Assembly Flanged A	鉄道車輪ユニットフランジ付きA
+part	Train Wheel Assembly Flanged B	鉄道車輪ユニットフランジ付きB
+part	Train Wheel Assembly Flanged C	鉄道車輪ユニットフランジ付きC
+part	Train Wheel Assembly Flanged D	鉄道車輪ユニットフランジ付きD
+part	Train Wheel Assembly Medium	中型鉄道車輪ユニット
+part	Train Wheel Assembly Small	小型鉄道車輪ユニット
+part	Train Wheel Assembly Steam Large A	鉄道車輪ユニット蒸気大型A
+part	Train Wheel Assembly Steam Large B	鉄道車輪ユニット蒸気大型B
+part	Train Wheel Assembly Steam Medium A	鉄道車輪ユニット蒸気中型A
+part	Train Wheel Assembly Steam Medium B	鉄道車輪ユニット蒸気中型B
+part	Train Wheel Assembly Steam Small A	鉄道車輪ユニット蒸気小型A
+part	Train Wheel Assembly Steam Small B	鉄道車輪ユニット蒸気小型B
+part	Train Wheel Assembly x1	鉄道車輪ユニットx1
+part	Train Wheel Assembly x1 Small	小型鉄道車輪ユニットx1
+part	Train Wheel Assembly x1 Small (Compact)	小型鉄道車輪ユニットx1（小型）
+part	Train Wheel Assembly x2	鉄道車輪ユニットx2
+part	Train Wheel Assembly x3	鉄道車輪ユニットx3
+part	Train Wheel Drive Piston Large	大型鉄道車輪駆動ピストン
+part	Train Wheel Drive Piston Medium	中型鉄道車輪駆動ピストン
+part	Train Wheel Drive Piston Small	小型鉄道車輪駆動ピストン
+part	Transponder	トランスポンダー
+part	Transponder Locator	トランスポンダー位置探知機
+part	Trigonometry	三角関数
+part	Turbine Engine	タービンエンジン
+part	Turret Ring (Large)	ターレットリング（大型）
+part	Turret Ring (Medium)	ターレットリング（中型）
+part	Turret Ring (Small)	ターレットリング（小型）
+part	Up/Down	アップダウン
+part	Vacuum Duct	真空ダクト
+part	Vehicle Parachute	ビークルパラシュート
+part	Velocity Pivot	速度ピボット|ベロシティピボット|速度制御ピボット|ベロピボ
+part	Velocity Pivot (Fluid)	速度ピボット（流体）
+part	Velocity Pivot (Power)	速度ピボット（動力）
+part	Viewing Scope	照準器
+part	Warhead (EMP)	弾頭（EMP）
+part	Warhead (Large)	弾頭（大型）
+part	Warhead (Medium)	弾頭（中型）
+part	Warhead (Small)	弾頭（小型）
+part	Warhead Body (Large)	弾頭本体（大型）
+part	Warhead Body (Medium)	弾頭本体（中型）
+part	Warhead Body (Small)	弾頭本体（小型）
+part	Water Extractor	水抽出器
+part	Wedge	ウェッジ
+part	Wedge 1x2	ウェッジ1x2
+part	Wedge 1x4	ウェッジ1x4
+part	Weight Block	ウェイトブロック
+part	Wheel 3x3	車輪3x3
+part	Wheel 3x3 (Suspension)	車輪3x3（サスペンション）
+part	Wheel 5x5	車輪5x5
+part	Wheel 5x5 (Suspension)	車輪5x5（サスペンション）
+part	Wheel 7x7	車輪7x7
+part	Wheel 7x7 (Suspension)	車輪7x7（サスペンション）
+part	Wheel 9x9	車輪9x9
+part	Wheel 9x9 (Suspension)	車輪9x9（サスペンション）
+part	Wheel Coaster	車輪コースター
+part	Wind Sensor	風向風速センサー
+part	Window 1x1	窓1x1
+part	Window 1x2	窓1x2
+part	Window 1x3	窓1x3
+part	Window 2x2	窓2x2
+part	Window 2x3	窓2x3
+part	Window 3x3	窓3x3
+part	Window Angle 1x1x1	窓曲がり1x1x1
+part	Window Angle 1x2x2	窓曲がり1x2x2
+part	Window Angle 1x3x3	窓曲がり1x3x3
+part	Window Angle 1x4x4	窓曲がり1x4x4
+part	Window Angle 2x1x1	窓曲がり2x1x1
+part	Window Angle 2x2x2	窓曲がり2x2x2
+part	Window Angle 2x3x3	窓曲がり2x3x3
+part	Window Angle 2x4x4	窓曲がり2x4x4
+part	Window Angle 3x1x1	窓曲がり3x1x1
+part	Window Angle 3x2x2	窓曲がり3x2x2
+part	Window Angle 3x3x3	窓曲がり3x3x3
+part	Window Angle 3x4x4	窓曲がり3x4x4
+part	Window Corner 2x3	窓コーナー2x3
+part	Window Corner 3x4	窓コーナー3x4
+part	Window Corner Full 1x1	窓コーナー完全型1x1
+part	Window Corner Full 2x2	窓コーナー完全型2x2
+part	Window Corner Full 3x3	窓コーナー完全型3x3
+part	Window Corner Full 4x4	窓コーナー完全型4x4
+part	Window Diamond 1x1x2	窓ひし形1x1x2
+part	Window Diamond 1x2x3	窓ひし形1x2x3
+part	Window Diamond 1x3x4	窓ひし形1x3x4
+part	Window Diamond 1x4x5	窓ひし形1x4x5
+part	Window Diamond 2x2x3	窓ひし形2x2x3
+part	Window Diamond 2x3x4	窓ひし形2x3x4
+part	Window Diamond 2x4x5	窓ひし形2x4x5
+part	Window Diamond 3x2x3	窓ひし形3x2x3
+part	Window Diamond 3x3x4	窓ひし形3x3x4
+part	Window Diamond 3x4x5	窓ひし形3x4x5
+part	Window Inverse Pyramid 1x1	窓逆ピラミッド1x1
+part	Window Inverse Pyramid 2x2x2	窓逆ピラミッド2x2x2
+part	Window Pyramid 1x1x1	窓ピラミッド1x1x1
+part	Window Pyramid 2x2x2	窓ピラミッド2x2x2
+part	Window Pyramid 3x3x3	窓ピラミッド3x3x3
+part	Wing Front Section (Small)	翼前部部品（小型）
+part	Wing Section (Large)	翼部品（大型）
+part	Wing Section (Medium)	翼部品（中型）
+part	Wing Section (Small)	翼部品（小型）
+part	Wing Section (XLarge)	翼部品（特大）
+part	Wing Section (XXLarge)	翼部品（超特大）
+part	Xor	XORゲート
+part	winch end	ウインチ端部
+map	30 Dollar Train Yard	30ドル操車場
+map	Ace Master Gold Dirt Separator	エースマスター金砂選別場
+map	Albiebie Train Stop	アルビエビ駅
+map	Andzen Trench	アンドゼン海溝
+map	ArcTech Survey Base	アークテック調査基地
+map	Arcturus	アークトゥルス
+map	Axol Massifs	アクソル山塊
+map	B3N Rille	B3Nリル
+map	BVG Logistics Depot	BVG物流センター
+map	Balfour Trench	バルフォア海溝
+map	Bell Rocks	ベル岩礁
+map	Benzin Gas Station	ベンジン給油所
+map	Biba Volcano	ビバ火山
+map	Blue Crater	ブルークレーター
+map	BlueKnight Opening	ブルーナイト開口部
+map	Brainz Train Yard	ブレインズ操車場
+map	Britzilla Uranium Mines	ブリッツィラ・ウラン鉱山
+map	Broken Arrow Isle	ブロークンアロー島
+map	Bubbles Watertower	バブルズ給水塔
+map	Bumblemert Crater	バンブルマートクレーター
+map	Campbell Lighthouse	キャンベル灯台
+map	Carnivore Salt Lake	カーニボア塩湖
+map	Cavern of Thales	タレスの洞窟
+map	Charlizard Train Stop	チャーリザード駅
+map	Chaykovsky Town	チャイコフスキーの町
+map	Chickensaur Gas Station	チキンソー給油所
+map	Chris Ranch	クリス牧場
+map	Clarke Airfield|Clarke Airport	クラーク飛行場|クラーク空港
+map	Co In Massifs	コイン山塊
+map	Coastguard Outpost	沿岸警備隊前哨基地
+map	Coastguard Outpost Beginner	初心者用沿岸警備隊前哨基地|初心者基地
+map	Coastguard Outpost TT	沿岸警備隊TT前哨基地
+map	Cod Cape	コッド岬
+map	Cool Devil Cavern	クールデビル洞窟
+map	Dagon Cavern	ダゴン洞窟
+map	Dargoino Caves	ダーゴイノ洞窟群
+map	Daylight Oil Refinery	デイライト製油所|デイライト精油所
+map	Dean Hall Mining Company	ディーンホール鉱業
+map	Deepdive Cave	ディープダイブ洞窟
+map	Delgado Island	デルガド島
+map	Donkk Coal Mines	ドンク炭鉱|ドンック炭鉱
+map	Dreadway Road	ドレッドウェイ道路
+map	Dreimor	ドライモア
+map	Dunewalker Island	デューンウォーカー島
+map	EggNog Cave	エッグノッグ洞窟
+map	Eggroll Rilles	エッグロールリル群
+map	Ember Cradle Ford	エンバークレイドルの浅瀬
+map	Empire Industries Metal Ore Foundry	エンパイア工業製錬所
+map	Endair Airfield	エンドエア飛行場|エンドエア空港
+map	Enzo Kats Village	エンゾカッツ村
+map	Etrain Terminal	Eトレインターミナル
+map	Expo Village	エキスポ村
+map	FJ Warner Docks	FJワーナー埠頭|ワーナー港
+map	Fishing Village	漁村
+map	G Tugg Peak	Gタグ峰
+map	Ghost Town	ゴーストタウン
+map	Gollop Brothers Vally	ゴロップ兄弟の谷
+map	Gorillaa Mare	ゴリラの海
+map	Gravedigger Truck Stop	グレイブディガー休憩所
+map	Gustav Island	グスタフ島
+map	HMS Midlothian	HMSミッドロージアン
+map	Harrison Airbase|Harrison Airfield|Harrison Base|Harrison	ハリソン空軍基地|ハリソン基地|ハリソン飛行場|ハリソン空港|ハリソン|ハリスン基地|ハリスン空軍基地|ハーリソン空軍基地|ハリソンエアベース
+map	Hennenberg Old Mine	ヘンネンベルク旧鉱山
+map	Holt Town	ホルトタウン|ホルトの町
+map	Hyanen Garage	ヒャネンガレージ
+map	Invett Craters	インヴェットクレーター群
+map	Ioquack Massifs	イオクアック山塊
+map	IronFox Entrance	アイアンフォックス入口
+map	Isle Of Donkk|Donkk Island|Donkk	ドンク島|ドンック島|ドンク
+map	JSI Dock	JSI埠頭
+map	John Harris Plateau	ジョンハリス高原
+map	Jojoneer Crater	ジョジョニアクレーター
+map	Jyochi Abyss	ジョチ深淵
+map	Kadath Plateau	カダス高原
+map	Kahrstrom Gas Station	カールストロム給油所
+map	Kalopsidiotis Chemical Storage	カロプシディオティス化学品貯蔵所
+map	Karn Industries Factory	カーン工業工場
+map	Keh Storage Facility	ケー貯蔵施設
+map	Kenichi Cave	ケンイチ洞窟
+map	Kenichi Train Stop	ケンイチ駅
+map	Keptin Aluminium Mines	ケプティンアルミ鉱山
+map	Keptin Aluminium Terminal	ケプティンアルミターミナル
+map	Keptin Sierra	ケプティン山脈
+map	Killmans Scuttle	キルマンズスカトル
+map	Kobold Iron Quarry	コボルド鉄鉱山
+map	Kobold Ore Terminal	コボルド鉱石ターミナル
+map	Kobra Craters	コブラクレーター群
+map	Krail Oilworks	クレイル石油施設
+map	Krimwand Canyons	クリムワンド峡谷群
+map	Kuartz Rille	クォーツリル
+map	Lair of Mobius	メビウスの隠れ家
+map	Lazy River	レイジー川
+map	Lennyn River	レニン川
+map	Lex Truck Stop	レックス休憩所
+map	Lighthouse Frantic	フランティック灯台
+map	Lighthouse OB	OB灯台
+map	Lorgs Cove	ローグス入り江
+map	Lothian Basin	ロージアン盆地
+map	Luderich Crater	ルーデリヒクレーター
+map	Lyams Garage	ライアムズガレージ
+map	MRN Jersey	MRNジャージー
+map	Magnus Shipbreaking Ltd.	マグナス船舶解体所
+map	Mallamar Gold Purification Lab	マラマー金精製研究所
+map	Marijnmandarijn Island	マレインマンダレイン島
+map	Mass Hole Shaft	マスホール立坑
+map	Mauve Train Yard	モーブ操車場
+map	McSteve Island	マックスティーブ島
+map	Meier Isles|Meier Islands	マイヤー諸島|メイヤー諸島|マイアー諸島
+map	Meneer Jorrit Rille	メネールヨリットリル
+map	Mikavdwiel Island	ミカファンデウィール島
+map	Momox Crater	モモックスクレーター
+map	Monkey Brain Launch Site	モンキーブレイン発射場|モンキーブレイン宇宙センター
+map	Mount Clive Sinclair	クライブシンクレア山
+map	Mount GB Danny	GBダニー山
+map	Mount Gerunimo	ゲルニモ山
+map	Mount Goldblum	ゴールドブラム山
+map	Mount Murtak	マータック山
+map	Mount Paradize	パラダイズ山
+map	Mount Spider	スパイダー山
+map	Mount Toddy	トディ山
+map	Mount Trapdoor	トラップドア山
+map	Mr Creebert Crater	ミスタークリーバートクレーター
+map	Mr. Franco Island	フランコ島
+map	Mr.G Massifs	ミスターG山塊
+map	Myke Entrance	マイク入口
+map	Nataera Ruins	ナタエラ遺跡
+map	Noah Village	ノア村
+map	North Harbor	ノースハーバー|北港
+map	North Meier Outpost	北マイヤー前哨基地|北メイヤー前哨基地
+map	ONeill Airbase|O'Neill Airbase|O’Neill Airbase|O'Neill|ONeill	オニール空軍基地|オニール基地|オニール飛行場|オニール空港|オニール
+map	Olli Switch Yard	オリ操車場
+map	Olsen Bay	オルセン湾
+map	Outcast Crater	アウトキャストクレーター
+map	Patrick Massifs	パトリック山塊
+map	Paulewaule Craters	ポーリーワーリークレーター群
+map	Personaggio Farm	ペルソナッジョ農場
+map	Prime King Road	プライムキング道路
+map	Propellant Factory	推進剤工場
+map	Pulnet Crater	パルネットクレーター
+map	Qwop Town	クウォップタウン
+map	Raptor Lighthouse	ラプター灯台
+map	RedPug Multi Ring Basins	レッドパグ多重環盆地
+map	Robert Barnsley Observatory	ロバートバーンズリー天文台
+map	Roknmatoz Crater	ロクンマトズクレーター
+map	Rootin Tootin Rock	ルーティントゥーティン岩
+map	SGK Research Outpost	SGK研究前哨基地
+map	SS1 Massifs	SS1山塊
+map	Sap Mountain	サップ山
+map	Sarnath Trench	サルナス海溝
+map	Scxeech Trading Yard	スキーチ交易所
+map	Serpentine Trainyard	サーペンタイン操車場
+map	Seuchenvater Crater	ゾイヒェンファータークレーター
+map	Sharpspoonful Island	シャープスプーンフル島
+map	Shymavan Desert	シャイマヴァン砂漠
+map	Sid Mead Sea	シドミード海
+map	Sid V Point	シドV岬
+map	Simple Mark Isle	シンプルマーク島
+map	Sky Crater	スカイクレーター
+map	Slin Crater	スリンクレーター
+map	Some Random Ewan Craters	サムランダムユアンクレーター群
+map	Speyguy Entrance	スペイガイ入口
+map	Spudonkey Point	スパドンキー岬
+map	Tajin Airstrip	タジン飛行場|タジン滑走路|タジン空港
+map	Tarn Rocks	ターン岩礁
+map	Teniente Vlaskovich Crater	テニエンテヴラスコビッチクレーター
+map	Tentacle Caves	テンタクル洞窟群
+map	Terminal Camodo|Camodo Terminal|Camodo	カモドターミナル|ターミナルカモド|カモド港|カモド|カモド駅|カモド埠頭
+map	Terminal Endo|Endo Terminal	エンドターミナル|ターミナルエンド|エンド港|エンド駅
+map	Terminal Spycakes|Spycakes Terminal|SpyCakes	スパイケーキターミナル|スパイケーキスターミナル|スパイケーキ港|スパイケーキ|スパイケーキス|スパイケークス|スパケ港|スパケ
+map	Terminal Trinite|Trinite Terminal|Trinite	トリニテターミナル|トリニティターミナル|トリニテ港|トリニテ
+map	Terrasaur Island	テラサウルス島
+map	The Sawyer Islands|Sawyer Islands|Sawyer Island|Sawyer	ソーヤー諸島|ソイヤー諸島|ソーヤー島|ソーヤー|ソイヤー
+map	Thomas Train Stop	トーマス駅
+map	Tigrrer Craters	ティガークレーター群
+map	Turmoil Desert	ターモイル砂漠
+map	Turtles Beach	タートルズビーチ
+map	Uran Wind Power Plant and Uranium Processing	ウラン風力発電所・ウラン処理施設
+map	Whack Crater	ワッククレーター
+map	White Sound	ホワイト海峡
+map	Wind Farm	風力発電所
+map	Woe River	ウォー川
+map	Wolfsbyte Crater	ウルフスバイトクレーター
+map	Wyvern Plateau	ワイバーン高原
+map	XFury Drilling Co. and Uranium Processing	XFury掘削会社・ウラン処理施設
+map	Zizos Gas Station	ジゾス給油所
+term	Stormworks|Stormworks: Build and Rescue	Stormworks|ストワ|ストわ|すとわ|ストウォ|ストームワークス|ストームワークスビルドアンドレスキュー
+term	Geometa	Geometa|ゲオメタ|ジオメタ
+term	microcontroller|micro-controller|microcontrollers|MC	マイコン|マイクロコントローラー|マイクロコントローラ
+term	microcontroller editor	マイコンエディタ|マイコンエディター
+term	vehicle editor	ビークルエディタ|ビークルエディター
+term	workbench	ワークベンチ|作業台
+term	modified workbench|modded workbench	拡張ワークベンチ|拡張ベンチ
+term	Steam Workshop	Steamワークショップ|スチームワークショップ
+term	workshop creation	ワークショップ作品|ワクショ作品
+term	vehicle|vehicles	ビークル|乗り物|車両
+term	creation|build	作品|自作機
+term	addon|add-on	アドオン
+term	addon editor	アドオンエディタ
+term	Custom Mode	カスタムモード
+term	Career Mode	キャリアモード
+term	Classic Career	クラシックキャリア
+term	Search and Destroy	サーチアンドデストロイ|武器DLC
+term	Industrial Frontier	インダストリアルフロンティア|産業DLC
+term	Space DLC	宇宙DLC
+term	Arid Island	乾燥島|砂漠島|アリッド島|アリッド
+term	Arctic	北極圏|北極
+term	starter base	初期基地|スターター基地
+term	creative base	クリエイティブ基地
+term	multiplayer base	マルチ基地|マルチプレイヤー基地
+term	player base	プレイヤー基地
+term	custom island	カスタム島
+term	seed|world seed	シード値|ワールドシード
+term	waypoint	ウェイポイント|ウェイポイント座標
+term	hangar	格納庫|ハンガー
+term	dry dock	乾ドック
+term	jetty	桟橋
+term	helipad	ヘリポート
+term	runway	滑走路
+term	spawn area	スポーン範囲
+term	build area	建造範囲|ビルド範囲
+term	spawn limit	スポーン制限|スポーン上限
+term	physics detail	物理演算精度|物理設定
+term	physics body|subgrid	物理ボディ|サブグリッド|別マージ
+term	merge tool	マージツール
+term	merge bodies	ボディをマージ
+term	center of mass|centre of mass|CoM	重心|質量中心
+term	center of buoyancy|centre of buoyancy	浮心
+term	center of lift|centre of lift	揚力中心
+term	watertight	水密|水密化
+term	airtight	気密
+term	flooding	浸水
+term	ballast tank	バラストタンク
+term	bilge pump	ビルジポンプ|排水ポンプ
+term	propeller shaft	プロペラシャフト
+term	differential thrust	差動推力
+term	thrust vectoring	推力偏向
+term	composite signal|composite	コンポジット信号|コンポジット|コンポジ|コンポ信号
+term	composite read	コンポジット読み取り|コンポジ読取
+term	composite write	コンポジット書き込み|コンポジ書込
+term	composite node	コンポジットノード
+term	number channel|numeric channel	数値チャンネル|数値ch|数値チャネル
+term	bool channel|boolean channel	ブールチャンネル|ブールch|オンオフチャンネル
+term	on/off signal	オンオフ信号|ブール信号
+term	number signal	数値信号
+term	video signal	映像信号
+term	logic node	ロジックノード|論理ノード
+term	logic editor	ロジックエディタ
+term	logic connection	ロジック接続
+term	number input	数値入力
+term	number output	数値出力
+term	bool input	ブール入力
+term	bool output	ブール出力
+term	input node	入力ノード
+term	output node	出力ノード
+term	Lua script|Lua	Luaスクリプト|ルアスクリプト
+term	Lua block	Luaブロック
+term	character limit	文字数上限|文字数制限
+term	tick rate|TPS	ティックレート|物理TPS
+term	ticks per second	毎秒ティック数
+term	one tick	1ティック
+term	rotations per second|RPS	毎秒回転数|秒間回転数
+term	engine control unit|ECU	エンジン制御ユニット|エンジン制御マイコン
+term	air-fuel ratio|AFR	空燃比
+term	stoichiometry	ストイキ|化学量論比
+term	engine stall	エンスト
+term	modular engine|modular engines	モジュラーエンジン|モジュラエンジン|モジュエン|モジュラーエンジン式
+term	jet engine	ジェットエンジン
+term	diesel engine	ディーゼルエンジン
+term	jet fuel	ジェット燃料
+term	fuel efficiency	燃費
+term	fuel tank	燃料タンク
+term	gear ratio	ギア比|減速比
+term	auto clutch	自動クラッチ
+term	cooling loop	冷却回路
+term	steam engine	蒸気機関
+term	nuclear reactor	原子炉
+term	fuel rod	燃料棒
+term	control rod	制御棒
+term	rotor collective|collective	コレクティブ|コレクティブピッチ
+term	cyclic	サイクリック|サイクリックピッチ
+term	tail rotor	テールローター|テイルローター
+term	main rotor	メインローター
+term	counter-rotating rotors	反転ローター
+term	coaxial rotors	同軸反転ローター
+term	autopilot|AP	自動操縦|オートパイロット
+term	altitude hold	高度維持|高度保持
+term	heading hold	方位維持|方位保持
+term	yaw	ヨー|ヨー角
+term	roll	ロール|ロール角
+term	pitch	ピッチ|ピッチ角
+term	local coordinates	ローカル座標|局所座標
+term	world coordinates	ワールド座標|世界座標
+term	angular velocity	角速度
+term	angular acceleration	角加速度
+term	radians	ラジアン
+term	turns	回転単位
+term	azimuth	方位角
+term	elevation	仰角
+term	radar lock	レーダーロック
+term	radar tracking	レーダー追尾
+term	radar contact	レーダー反応
+term	field of view|FOV	視野角|視野
+term	radar sweep	レーダー走査
+term	target lead	見越し量
+term	lead calculation	偏差計算
+term	lead aiming	偏差射撃|見越し射撃
+term	ballistic calculator	弾道計算機|弾道計算マイコン
+term	ballistic calculation	弾道計算
+term	fire control system|FCS	射撃管制装置|火器管制システム|射撃統制装置
+term	anti-aircraft gun|AA gun	対空砲|高射砲
+term	close-in weapon system|CIWS	近接防御火器システム
+term	active radar homing|ARH	アクティブレーダー誘導
+term	semi-active radar homing|SARH	セミアクティブレーダー誘導
+term	proportional navigation|PN	比例航法
+term	surface-to-air missile|SAM	地対空ミサイル|艦対空ミサイル
+term	air-to-air missile|AAM	空対空ミサイル
+term	anti-ship missile|AShM	対艦ミサイル
+term	missile guidance	ミサイル誘導
+term	proximity fuze|proximity fuse	近接信管
+term	time fuze|timed fuse	時限信管
+term	airburst	空中炸裂|空中起爆
+term	autoloader	自動装填装置|オートローダー
+term	turret	砲塔
+term	muzzle velocity	初速|砲口初速
+term	armor-piercing rounds|AP rounds	徹甲弾|AP弾
+term	high-explosive rounds|HE rounds	榴弾|HE弾
+term	kinetic rounds	運動エネルギー弾|K弾
+term	incendiary rounds	焼夷弾
+term	chaff	チャフ
+term	search and rescue|SAR	捜索救難
+term	transponder beacon	トランスポンダービーコン
+term	rescue mission	救助ミッション
+term	desync	同期ズレ|同期ずれ
+term	dedicated server	専用サーバー|専用鯖
+slang	spawn the vehicle	ビークルを出す|車両をスポーンさせる
+slang	return it to the workbench	作業台に戻す|ワークベンチに戻す|ベンチに戻す
+slang	upload it to the Workshop	ワークショップに上げる|ワクショに上げる
+slang	Physics glitch	物理バグ|物理演算バグ
+slang	phantom force	謎力|謎の力
+slang	joint displacement	ピボットの脱臼|脱臼バグ|脱臼
+slang	the physics simulation is slowing down	物理演算が重い|物理が重い
+slang	the TPS dropped	TPS落ちた|TPSが落ちた
+slang	modified via XML	XML編集済み|XML改造|XML改変
+slang	infinite electricity	電力無限|無限電力
+slang	infinite fuel	燃料無限|無限燃料
+slang	infinite ammo	弾薬無限|無限弾薬
+slang	the gearbox is backwards	ギアボックスが逆
+slang	the engine stalled	エンストした
+slang	it isn't watertight	水密が取れてない|水密取れてない|水密じゃない
+slang	it's taking on water	浸水してる
+slang	flip it over	ひっくり返す
+slang	it's only moving on the host's side	ホスト側でしか動かない
+slang	simulation slowdown	物理落ち|スローモーション化
+slang	Stormworks player	ストームワーカー|ストワ民
+slang	Stormworks physics	ストワ物理|ストワの物理演算|ストわ物理
+slang	meet at the hangar	格納庫集合|格納庫に集合
+slang	meet on the runway	滑走路集合|滑走路に集合
+slang	meet at the dock	ドック集合|ドックに集合

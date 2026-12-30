@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>Koto Relay</string>
+<key>CFBundleDisplayName</key><string>Koto Relay</string>
+<key>CFBundleExecutable</key><string>KotoRelay</string>
+<key>CFBundleIconFile</key><string>icon.icns</string>
+<key>CFBundleIdentifier</key><string>local.kotorelay.desktop</string>
+<key>CFBundleVersion</key><string>6</string>
+<key>CFBundleShortVersionString</key><string>0.2.3</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>LSMinimumSystemVersion</key><string>13.3</string>
+<key>NSPasteboardUsageDescription</key><string>Translate text copied from Discord or pasted into Koto Relay on this Mac.</string>
+</dict></plist>

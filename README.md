@@ -20,3 +20,33 @@ For keyboard-only translation, copy the text once, press **Ctrl + Shift + E**, w
 The **Stormworks glossary** is under Settings. English and Japanese searches work offline. Click a term to copy it.
 
 This unsigned test build has been packaged and checked on macOS. Windows hardware testing is pending. Review translations before sending them. See the included **START HERE.txt** for the full setup instructions and each folder's notices for third-party licenses.
+
+## Windows compatibility
+
+The download above is the original **unsigned v0.2.2**. Smart App Control may block the bundled llama-server.exe or a DLL. If that happens, quit the app and check **Windows Security → Protection history**. Keep protection enabled. The app needs a working local inference engine to translate.
+
+The 0.2.3 source defers Windows model loading until the first translation, reduces ARM64 startup work and stops retrying denied launches. The first translation can take longer. These changes cannot make an unsigned engine trusted.
+
+## Code signing policy
+
+Read our [Code signing policy](SIGNING.md), [privacy policy](SIGNING.md#privacy-policy) and [removal instructions](SIGNING.md#removal). We are preparing to apply to SignPath Foundation. All current downloads are unsigned.
+
+## Build from source
+
+[Windows CI](https://github.com/okamuru/KotoRelay/actions/workflows/windows.yml) runs native tests and builds each architecture separately. CI outputs the application executable only. The bot never publishes releases automatically.
+
+For cross-compilation on macOS, install Go 1.26.2 and LLVM-MinGW with the toolchain bin directory on PATH. Run these commands at the repository root.
+
+```sh
+go mod download
+go mod verify
+go test -buildvcs=false -tags desktop,production .
+bash packaging/windows.sh amd64
+bash packaging/windows.sh arm64
+```
+
+For local Windows testing, place the matching build/amd64/KotoRelay.exe or build/arm64/KotoRelay.exe in a separate copy of the corresponding extracted Windows folder. The current app expects fast.gguf and separate cpu and engine folders. Standard unit tests skip model-dependent cases unless KOTO_TEST_RESOURCES is set.
+
+The [MIT license](LICENSE) covers Koto Relay's own code. [Third-party notices](NOTICES.txt) apply to dependencies. No model weights or third-party runtime binaries are stored in this repository. The older portable download includes [Liquid AI's translation model](https://huggingface.co/LiquidAI/LFM2-350M-ENJP-MT-GGUF) under its own terms, including commercial restrictions. See LICENSE-LFM.txt in the download. Optional model downloads have their own terms. Stormworks and Discord names belong to their respective owners. This is an independent project.
+
+[English guide](Start-here.txt) · [日本語ガイド](GUIDE.ja.md)

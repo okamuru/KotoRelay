@@ -1,0 +1,10 @@
+void krInit(void);
+int krHot(void);
+int krDiscord(void);
+int krGame(void);
+unsigned long long krSeq(void);
+char* krRead(void);
+unsigned long long krCopy(const char*,unsigned long long);
+void krToast(const char*,int);
+unsigned long krFocus(void);
+int krModifier(void);

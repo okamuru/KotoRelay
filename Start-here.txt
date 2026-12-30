@@ -1,0 +1,115 @@
+Koto Relay 0.2.2  |  English ⇄ Japanese
+========================================
+Windows   Choose x64 for Intel or AMD, ARM64 for Windows on Arm.
+Extract the whole ZIP. Open KotoRelay.exe inside the
+KotoRelay folder. Keep both engine folders and fast.gguf next to it.
+The app uses Microsoft Edge WebView2 Runtime and Visual C++ Runtime.
+If needed, get them from Microsoft.
+https://developer.microsoft.com/microsoft-edge/webview2/
+https://aka.ms/vs/17/release/vc_redist.x64.exe
+https://aka.ms/vs/17/release/vc_redist.arm64.exe
+
+Mac with Apple silicon   Open Koto Relay.app after extracting the ZIP.
+Allow clipboard access when prompted. This is a local test build with an
+ad hoc signature on Mac and no publisher signature on Windows.
+
+GET STARTED
+1. Open the app and wait for Game · CPU. Leave it open or minimized.
+2. Select text in Discord or another app. Hold Ctrl on Windows or
+   Command on Mac, then tap C twice within one second. Copying once
+   leaves the clipboard alone after your app's normal copy.
+3. Read the preview. Click Copy to put the translation on the clipboard,
+   then paste with Ctrl + V or Command + V. Nothing is sent automatically.
+   Click × to close the preview or let it disappear after 12 seconds.
+
+Prefer the main window? Turn on “Open the main window” in Settings.
+For one-copy previews, choose “Copy once · Discord desktop only”. These
+previews ignore clicks and close after seven seconds. For a keyboard-only
+reply, copy once, press Ctrl + Shift + E or Command + Shift + E, wait for
+“Copied”, then paste. This works from any app, even in manual mode.
+
+Use Paste & translate if a shortcut
+conflicts with another app. You can also paste into the editor to translate
+immediately. Typing pauses of 0.6 seconds trigger translation. Enter also translates. Shift + Enter inserts a new line.
+Choose the source language if auto-detection gets it wrong. Use up to 50,000
+characters per request. Check the main window for the complete result.
+
+LONG TEXT
+Paste text, copy twice, or use the translate-to-clipboard shortcut. When
+typing over 600 characters, press Enter or Translate to start. Automatic
+single-copy previews stop at 600 characters to avoid heavy background work.
+Long texts are translated one section at a time with the selected model.
+They neither use nor update chat history. Wording can vary between parts.
+The app reuses identical sections only within the current job.
+Check progress in the main window. Stop keeps the displayed partial result
+available for manual copying. A new translation or automatic Game mode
+can interrupt a job. Starting again translates from the beginning.
+
+PRIVACY
+Double-copy mode checks the clipboard change counter and the modifier key
+after a change. It reads text only on the second change in the same active
+app. Apps that skip repeated copies may not trigger a preview. Two quick
+copies of different selections can translate the second one. Use the
+manual shortcut if necessary. One-copy Discord mode uses the foreground
+app when a clipboard change is detected. Turn off the switch to disable
+automatic previews. “Copy once · All apps” previews new copies even outside Discord. Avoid copying private
+text while sharing your screen. The preview is visible to anyone who can
+see that screen. The app does not save chat history to disk or send messages.
+It uses a local inference process on 127.0.0.1 with a random key. Your
+system clipboard history and sync settings still apply.
+
+MODES
+Game uses LFM2 350M Q5_K_M with two inference threads and no GPU offload.
+Standard requests GPU acceleration via Vulkan on Windows or Metal on Mac.
+Quality downloads an optional 2.49 GB TranslateGemma 4B Q4_K_M file once.
+Choose Quality in Settings, download, then select Done. Download requires
+internet. Translation works offline. https://ai.google.dev/gemma/terms
+Source https://huggingface.co/mradermacher/translategemma-4b-it-GGUF
+To reclaim space, close the app and remove quality.gguf in
+%LOCALAPPDATA%\KotoRelay or ~/Library/Application Support/KotoRelay.
+
+Game mode is the safest choice while playing. Automatic switching detects
+full-screen foreground windows on Windows and some game installation
+paths on Mac. It can miss games or trigger for other apps. The override
+lasts for 90 seconds after detection. Exclusive full screen may hide the
+preview. Use borderless mode or check the main window.
+
+
+CONTEXT TRANSLATION
+Open Settings, choose Context · GPU or Context · CPU under Translation
+mode, download the shared 2.50 GB model once and click Done.
+
+Turn off “Use chat context” at the bottom of the window to translate a
+single message with the same Qwen3 model. This clears previous messages
+and stops adding new ones to context. Turn it back on to start fresh.
+Your choice persists across restarts. In Settings, click Done to apply.
+
+With chat context on, try translating
+an invitation followed by “I'm down.” Compare it with a conversation about
+reviving a teammate. Review the result before pasting. The model can
+misinterpret a message or carry over details from the previous topic.
+
+Koto Relay uses up to five recent originals translated in Context mode,
+limited to 2,400 bytes of reference text. It cannot see your Discord
+channel. Click Reset when switching channels or DMs. Typing previews do
+not enter history until you translate explicitly or copy the result.
+Context stays in memory and expires five minutes after the last confirmed
+message. It clears on mode changes and when you quit.
+
+Automatic Game mode clears context and loads the small model. To keep
+context while gaming, turn off “Switch to Game mode automatically”.
+Context · CPU disables GPU offload and uses two inference threads. It
+can be slow and still uses system memory and CPU. No NPU is required.
+To remove the model, quit and delete context.gguf beside quality.gguf.
+Model source, Qwen3-4B-Instruct-2507 Q4_K_M
+https://huggingface.co/unsloth/Qwen3-4B-Instruct-2507-GGUF
+
+STORMWORKS GLOSSARY
+Choose Settings, then Browse next to Stormworks glossary. Search in either
+language and click a name to copy it. Includes 707 component names, 185
+map labels and 173 terms and player expressions. Japanese spellings are
+suggestions. Automatic matching is on by default and independent of chat
+history. Context modes use matched terms as translation guidance. Other
+models normalize some names before translation. Ambiguous abbreviations
+may need context. To disable automatic matching, uncheck the option and
+click Done. The glossary works offline without the game installed.

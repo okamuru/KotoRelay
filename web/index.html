@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Koto Relay</title><link rel="stylesheet" href="app.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 5V4a2 2 0 0 0-2-2H5a3 3 0 0 0-3 3v8a2 2 0 0 0 2 2h1"/></symbol>
+<symbol id="paste" viewBox="0 0 24 24"><rect x="7.5" y="2" width="9" height="5" rx="2"/><path d="M7 4H5a2 2 0 0 0-2 2v14q0 2 2 2h14q2 0 2-2V6q0-2-2-2h-2M8 13h8m-8 4h5"/></symbol>
+<symbol id="clear" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+<symbol id="tune" viewBox="0 0 24 24"><path d="M3 7h4m6 0h8M3 17h9m6 0h3"/><circle cx="10" cy="7" r="3"/><circle cx="15" cy="17" r="3"/></symbol>
+<symbol id="swap" viewBox="0 0 24 24"><path d="m15 4 5 5H4m5 11-5-5h16"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-6-6 6 6-6 6"/></symbol>
+</defs></svg>
+<header>
+ <img src="mark.svg" width="38" height="38"><b>Koto Relay</b>
+ <div class="spacer"></div>
+ <div class="status"><i></i><span id="engine"></span></div>
+ <button id="lang">日本語</button>
+ <button id="settings"><svg><use href="#tune"/></svg></button>
+</header>
+<main>
+ <div class="row quick"><div class="badge"><svg><use href="#copy"/></svg></div>
+ <div><strong id="watchTitle"></strong><small id="hint"></small></div>
+ <div class="spacer"></div><button id="toggle" role="switch" aria-label="Auto translate"></button></div>
+ <section>
+   <div class="row bar"><select id="direction"></select><button id="flip"><svg><use href="#swap"/></svg></button><strong id="target"></strong>
+   <div class="spacer"></div><button id="wipe"><svg><use href="#clear"/></svg></button></div>
+   <textarea id="source" spellcheck="false" dir="auto"></textarea>
+   <div class="row action"><button id="pasteButton"><svg><use href="#paste"/></svg><span data-i="paste"></span></button><div class="spacer"></div>
+   <small id="count">0 / 50,000</small><button id="run" class="primary"><span data-i="run"></span><svg><use href="#arrow"/></svg></button></div>
+ </section>
+ <section class="bottom">
+  <div class="row"><label data-i="result"></label><div class="spacer"></div><small id="time"></small><button id="stop" data-i="stop" hidden></button></div>
+  <progress id="progress" hidden></progress><div id="output" tabindex="0" aria-live="polite"></div>
+  <div class="row"><small id="note"></small><div class="spacer"></div>
+  <button id="copyButton" disabled><svg><use href="#copy"/></svg><span id="copyLabel"></span></button></div>
+ </section>
+</main>
+<footer><div class="row"><svg viewBox="0 0 24 24"><path d="m12 2 9 4v5q0 7-9 11-9-4-9-11V6Z"/><path d="m8 12 3 3 5-6"/></svg><span data-i="local"></span></div><div class="spacer"></div><div id="contextControls" class="row" hidden>
+<button id="historyToggle" role="switch" aria-checked="true"><span data-i="useHistory"></span><span class="rail" aria-hidden="true"></span></button>
+<button id="reset" hidden></button></div><div class="spacer"></div><span id="shortcut"></span></footer>
+<dialog id="panel"><div class="row"><h2 data-i="settings"></h2><div class="spacer"></div><button id="close"><svg><use href="#clear"/></svg></button></div>
+ <label data-i="scope"></label><select id="watch"></select><p id="scopeText"></p>
+ <div class="row check" id="openMode"><input type="checkbox" id="expand"><label for="expand" data-i="expand"></label></div>
+ <label data-i="mode"></label><select id="mode"></select><div id="historyRow" class="row check" hidden><input type="checkbox" id="useHistory" aria-describedby="modeText"><label for="useHistory" data-i="useHistory"></label></div><p id="modeText"></p>
+ <div id="downloadArea" hidden><p id="modelTerms" data-i="terms"></p><button id="download" class="primary"></button></div>
+ <div class="row check" id="dictionaryRow"><input type="checkbox" id="storm"><label for="storm" data-i="storm"></label><div class="spacer"></div><button id="browse" data-i="browse"></button></div>
+ <div class="row check"><input type="checkbox" id="guard"><label for="guard" data-i="guard"></label></div>
+ <p id="guardHint"></p>
+ <div class="row"><small id="version">Koto Relay  0.2.3</small><div class="spacer"></div><button class="primary" id="done" data-i="done"></button></div>
+</dialog>
+<dialog id="dictionary" aria-labelledby="dictTitle">
+ <div class="row"><h2 id="dictTitle" data-i="storm"></h2><div class="spacer"></div><button id="closeDict" aria-label="Close"><svg><use href="#clear"/></svg></button></div>
+ <p data-i="dictHint"></p>
+ <div class="row"><input id="query" type="search" autocomplete="off" spellcheck="false" autofocus><select id="kind"></select></div>
+ <div class="row" id="dictCount"><small id="matchCount"></small><div class="spacer"></div><small id="copyTerm" role="status"></small></div>
+ <div id="terms"></div>
+</dialog>
+<script src="app.js"></script></body></html>

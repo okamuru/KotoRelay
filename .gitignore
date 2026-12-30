@@ -1,0 +1,13 @@
+build/
+dist/
+*.syso
+share/
+checks/
+github/
+.DS_Store
+*.gguf
+*.part
+*.pfx
+*.p12
+*.key
+.env*
