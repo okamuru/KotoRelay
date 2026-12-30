@@ -30,6 +30,7 @@ type swHit struct {
 var swWords = buildIndex()
 
 func buildIndex() [2]swIndex {
+	stormData = strings.ReplaceAll(stormData, "\r\n", "\n")
 	idx := [2]swIndex{{}, {}}
 	for _, line := range strings.Split(strings.TrimSpace(stormData), "\n") {
 		fields := strings.Split(line, "\t")
