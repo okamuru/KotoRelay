@@ -11,3 +11,6 @@ github/
 *.p12
 *.key
 .env*
+node_modules/
+web/wllama.js
+web/wllama.wasm

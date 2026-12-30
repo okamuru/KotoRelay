@@ -7,6 +7,10 @@ case "$1" in
   *) exit 2 ;;
 esac
 export GOARCH=$1 CC=$prefix-clang CXX=$prefix-clang++
+if [[ "$1" == arm64 ]]; then
+  npm ci --ignore-scripts --no-audit --no-fund
+  node packaging/webgpu.cjs
+fi
 mkdir -p "build/$1"
 "$prefix-windres" -i packaging/icon.rc -o "resource_windows_$1.syso"
 go build -trimpath -mod=readonly -buildvcs=false -tags desktop,production \

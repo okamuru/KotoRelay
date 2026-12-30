@@ -25,7 +25,15 @@ This unsigned test build has been packaged and checked on macOS. Windows hardwar
 
 The download above is the original **unsigned v0.2.2**. Smart App Control may block the bundled llama-server.exe or a DLL. If that happens, quit the app and check **Windows Security → Protection history**. Keep protection enabled. The app needs a working local inference engine to translate.
 
-The 0.2.3 source defers Windows model loading until the first translation, reduces ARM64 startup work and stops retrying denied launches. The first translation can take longer. These changes cannot make an unsigned engine trusted.
+The 0.2.4 source defers Windows model loading until the first translation, reduces ARM64 startup work and stops retrying denied launches. The first translation can take longer. These changes cannot make an unsigned engine trusted.
+
+## Windows ARM64 GPU experiment (source builds)
+
+Select **Standard · WebGPU** for the included translation model. The optional **Context · WebGPU** and **Quality · WebGPU** modes use the same local GGUF files as the CPU runtime. WebView2 must support hardware WebGPU, shader-f16 and WebAssembly JSPI. The application loads the selected model only on demand. Allow temporary storage of the model size plus headroom. A cold start can take tens of seconds. Models are released after about five minutes of GPU inactivity.
+
+If GPU initialization or a WebGPU request fails, the app retries on the CPU and indicates the fallback. Restart to retry that GPU mode. Game mode stays on CPU. To keep the selected GPU mode in a full-screen game, clear **Switch to Game mode automatically**. GPU acceleration can compete with games for memory and processing time. There is no remote inference.
+
+The Windows build embeds [wllama](https://github.com/ngxson/wllama) 4.1.0 from the locked npm package. Only the ARM64 desktop UI uses this path. The native command-line self-test exercises the separate llama.cpp runtime, not WebGPU. The v0.2.2 download above does not include this experiment.
 
 ## Code signing policy
 
@@ -35,7 +43,7 @@ Read our [Code signing policy](SIGNING.md), [privacy policy](SIGNING.md#privacy-
 
 [Windows CI](https://github.com/okamuru/KotoRelay/actions/workflows/windows.yml) runs native tests and builds each architecture separately. CI outputs the application executable only. The bot never publishes releases automatically.
 
-For cross-compilation on macOS, install Go 1.26.2 and LLVM-MinGW with the toolchain bin directory on PATH. Run these commands at the repository root.
+For cross-compilation on macOS, install Go 1.26.2, Node.js with npm and LLVM-MinGW with the toolchain bin directory on PATH. Run these commands at the repository root.
 
 ```sh
 go mod download

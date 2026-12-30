@@ -89,7 +89,7 @@ type Result struct {
 }
 
 func (a *App) info() map[string]any {
-	return map[string]any{"engine": a.ready, "keyerror": a.keyerror, "prefs": a.settings, "quality": installed(), "context": modelReady("context"), "messages": len(a.history.messages), "os": runtime.GOOS, "guarded": a.guarded}
+	return map[string]any{"webgpu": armWebGPU, "engine": a.ready, "keyerror": a.keyerror, "prefs": a.settings, "quality": installed(), "context": modelReady("context"), "messages": len(a.history.messages), "os": runtime.GOOS, "guarded": a.guarded}
 }
 func (a *App) State() map[string]any { a.mu.Lock(); defer a.mu.Unlock(); return a.info() }
 func (a *App) Save(p Prefs) error {
@@ -355,6 +355,10 @@ func (a *App) startTranslation(s, dir string, clip uint64, replace, commit bool)
 				r.Text, err = a.e.translate(ctx, s, jp)
 			}
 		}
+		actual := mode
+		if a.e.gpu != nil && a.e.gpu.failed[mode] {
+			actual = "fallback"
+		}
 		a.e.Unlock()
 		a.mu.Lock()
 		defer a.mu.Unlock()
@@ -374,8 +378,8 @@ func (a *App) startTranslation(s, dir string, clip uint64, replace, commit bool)
 			a.source = 0
 			a.emit("engine", "failed")
 		} else {
-			a.ready = mode
-			a.emit("engine", mode)
+			a.ready = actual
+			a.emit("engine", actual)
 		}
 		if s == "" {
 			a.emit("idle", mode)
@@ -659,8 +663,13 @@ func main() {
 		a.settings = defaultPrefs()
 		a.settings.Guard = false
 	}
+	server := &assetserver.Options{Assets: assets}
+	if armWebGPU {
+		a.e.gpu = &gpuLink{failed: make(map[string]bool), emit: func(event string, value any) { a.emit(event, value) }}
+		server.Handler = a.e.gpu
+	}
 	err := wails.Run(&options.App{StartHidden: uiTesting, Title: "Koto Relay", Width: 908, Height: 605, MinWidth: 610, MinHeight: 560,
-		Windows: &windows.Options{WebviewGpuIsDisabled: true}, BackgroundColour: options.NewRGB(15, 20, 29), AssetServer: &assetserver.Options{Assets: assets},
+		Windows: &windows.Options{WebviewGpuIsDisabled: !armWebGPU}, BackgroundColour: options.NewRGB(15, 20, 29), AssetServer: server,
 		OnStartup: func(ctx context.Context) {
 			a.ctx = ctx
 			a.emit = func(event string, value any) { ui.EventsEmit(ctx, event, value) }

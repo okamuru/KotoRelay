@@ -6,8 +6,8 @@
 <key>CFBundleExecutable</key><string>KotoRelay</string>
 <key>CFBundleIconFile</key><string>icon.icns</string>
 <key>CFBundleIdentifier</key><string>local.kotorelay.desktop</string>
-<key>CFBundleVersion</key><string>6</string>
-<key>CFBundleShortVersionString</key><string>0.2.3</string>
+<key>CFBundleVersion</key><string>7</string>
+<key>CFBundleShortVersionString</key><string>0.2.4</string>
 <key>CFBundlePackageType</key><string>APPL</string>
 <key>NSHighResolutionCapable</key><true/>
 <key>LSMinimumSystemVersion</key><string>13.3</string>

@@ -29,6 +29,8 @@ var base, data string
 var local = &http.Client{Transport: &http.Transport{Proxy: nil}, CheckRedirect: func(*http.Request, []*http.Request) error { return http.ErrUseLastResponse }, Timeout: 45 * time.Second}
 
 type engine struct {
+	gpu        *gpuLink
+	usingGPU   bool
 	storm      bool
 	blocked    bool
 	retryAfter time.Time
@@ -39,6 +41,10 @@ type engine struct {
 }
 
 func (e *engine) stop() {
+	if e.usingGPU {
+		e.gpu.emit("gpu-release", true)
+		e.usingGPU = false
+	}
 	if e.cmd != nil {
 		_ = e.cmd.Process.Kill()
 		<-e.done
@@ -47,6 +53,22 @@ func (e *engine) stop() {
 	e.mode = ""
 }
 func (e *engine) request(ctx context.Context, path string, body any, out any) error {
+	if e.usingGPU {
+		mode := e.mode
+		err := e.gpu.request(ctx, mode, path, body, out)
+		if ctx.Err() != nil {
+			return ctx.Err()
+		}
+		if err == nil {
+			return nil
+		}
+		// One attempt per model per session. Repeat the same prompt on local CPU.
+		e.gpu.failed[mode] = true
+		e.stop()
+		if err = e.start(ctx, mode); err != nil {
+			return err
+		}
+	}
 	method := "GET"
 	var reader io.Reader
 	if body != nil {
@@ -63,7 +85,7 @@ func (e *engine) request(ctx context.Context, path string, body any, out any) er
 	client := local
 	// A cold CPU prompt can take longer than GPU inference. A new copy, a
 	// mode change or Reset still cancels the old request immediately.
-	if e.mode == "contextcpu" && path == "/v1/chat/completions" {
+	if (e.mode == "contextcpu" || (e.gpu != nil && contextual(e.mode))) && path == "/v1/chat/completions" {
 		client = &http.Client{Transport: local.Transport, CheckRedirect: local.CheckRedirect, Timeout: 2 * time.Minute}
 	}
 	r, err := client.Do(req)
@@ -86,6 +108,14 @@ var errEngineStopped = errors.New("engine startup failed")
 // Never retry a policy denial in this app session, even on a mode switch.
 // Back off on ambiguous startup failures, including a missing DLL.
 func (e *engine) start(ctx context.Context, mode string) error {
+	if e.gpu != nil && !cpuMode(mode) && !e.gpu.failed[mode] {
+		if !e.usingGPU || e.mode != mode {
+			e.stop()
+			e.mode = mode
+			e.usingGPU = true
+		}
+		return nil
+	}
 	if e.blocked {
 		return errEngineDenied
 	}
@@ -113,12 +143,13 @@ func (e *engine) launch(ctx context.Context, mode string) error {
 		}
 	}
 	e.stop()
+	onCPU := cpuMode(mode) || e.gpu != nil
 	model := filepath.Join(base, "fast.gguf")
 	bin := "llama-server"
 	dir := "engine"
 	if runtime.GOOS == "windows" {
 		bin += ".exe"
-		if cpuMode(mode) {
+		if onCPU {
 			dir = "cpu"
 		}
 	}
@@ -147,7 +178,7 @@ func (e *engine) launch(ctx context.Context, mode string) error {
 	if runtime.GOOS == "windows" && runtime.GOARCH == "arm64" {
 		args = append(args, "--no-warmup", "--batch-size", "256", "--ubatch-size", "64")
 	}
-	if cpuMode(mode) {
+	if onCPU {
 		args = append(args, "--device", "none", "-ngl", "0", "--no-op-offload")
 
 	} else {
@@ -161,10 +192,10 @@ func (e *engine) launch(ctx context.Context, mode string) error {
 		}
 	}
 	cmd.Env = append(cmd.Env, "LLAMA_API_KEY="+e.key, "OMP_NUM_THREADS=2", "OPENBLAS_NUM_THREADS=1")
-	if runtime.GOOS == "darwin" && cpuMode(mode) {
+	if runtime.GOOS == "darwin" && onCPU {
 		cmd.Env = append(cmd.Env, "GGML_METAL_DEVICES=0")
 	}
-	if cpuMode(mode) {
+	if onCPU {
 		prepare(cmd, "game")
 	} else {
 		prepare(cmd, mode)
@@ -174,7 +205,7 @@ func (e *engine) launch(ctx context.Context, mode string) error {
 	}
 	e.done = make(chan struct{})
 	e.cmd = cmd
-	if cpuMode(mode) {
+	if onCPU {
 		afterStart(cmd, "game")
 	} else {
 		afterStart(cmd, mode)

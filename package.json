@@ -1,0 +1,5 @@
+{
+  "name": "kotorelay-webgpu",
+  "private": true,
+  "dependencies": { "@wllama/wllama": "4.1.0" }
+}
